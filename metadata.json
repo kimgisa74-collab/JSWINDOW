@@ -1,0 +1,8 @@
+{
+  "name": "JS WINDOW-고품질의 가성비 끝판왕 창호!",
+  "description": "창호유리공장 일괄 원스톱 생산\n\n",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
